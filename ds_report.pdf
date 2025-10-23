@@ -1,0 +1,32 @@
+
+#  ds_report.pdf` — Summary Template
+
+*Title:  
+Market Sentiment vs Trader Behavior — Insights from Hyperliquid Data
+
+**Objective:**  
+To analyze how trader behavior (profitability, leverage, volume, direction) aligns or diverges from market sentiment (Fear vs Greed).
+
+*Key Findings:
+
+- PnL Trends:  
+  Traders tend to show lower profitability during periods of Fear, with higher variance in Greed.
+
+- Leverage Behavior:  
+  Leverage usage appears more aggressive during Greed, suggesting increased risk appetite.
+
+- Trade Volume:  
+  Larger trade sizes are more common during Greed, indicating higher confidence or momentum chasing.
+
+- Trade Direction:  
+  BUY trades dominate during Greed, while SELL trades are more frequent during Fear — aligning with psychological expectations.
+
+*Visuals:  
+All charts are saved in `outputs/` and include:
+- `pnl_by_sentiment_sampled.png`
+- `leverage_by_sentiment_sampled.png`
+- `volume_by_sentiment_sampled.png`
+- `trade_side_by_sentiment_sampled.png`
+
+*Conclusion:  
+Market sentiment significantly influences trader behavior. These patterns can inform smarter trading strategies and risk management frameworks.
